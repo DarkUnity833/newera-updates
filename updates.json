@@ -1,1 +1,9 @@
-
+{
+  "neweraflora": {
+    "latest": "2.9.0",
+    "changelog": [
+      {"version": "2.9.0", "date": "2026-12-10", "text": "• Новые цветы\n• Исправлен краш"}
+    ]
+  },
+  "newerageolosys": { "latest": "2.8.1", "changelog": [] }
+}
