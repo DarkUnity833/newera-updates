@@ -31,10 +31,22 @@
   },
   "neweracombat": {
     "latest": "1.0.0",
-    "changelog": []
+    "changelog": [
+      {
+        "version": "1.1.0",
+        "date": "2026-12-04",
+        "text": "• Herobrine has been removed again. A new action movie has been made. Movement. Tactical capabilities"
+      }
+    ]
   },
   "neweraenvironment": {
     "latest": "1.0.0",
-    "changelog": []
+    "changelog": [
+      {
+        "version": "1.1.0",
+        "date": "2026-12-04",
+        "text": "• Herobrine has been removed again. A new action movie has been made. Movement. Tactical capabilities \n• And it only gets better from here! :D"
+      }
+    ]
   }
 }
