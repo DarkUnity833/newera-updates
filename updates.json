@@ -2,8 +2,25 @@
   "neweraflora": {
     "latest": "2.8.0",
     "changelog": [
-      {"version": "2.9.0", "date": "2026-12-10", "text": "• Переработан внешний вид посевных и диких растений, добавлена поддержка тегов для других модов\n• Исправлен краш"}
+      {"version": "2.8.0", "date": "2026-12-04", "text": "• First release with update checker"}
     ]
   },
-  "newerageolosys": { "latest": "2.7.0", "changelog": [] }
+  "newerageolosys": {
+    "latest": "2.8.0",
+    "changelog": [
+      {"version": "2.8.0", "date": "2026-12-04", "text": "• First release with update checker"}
+    ]
+  },
+  "newerafoundation": {
+    "latest": "1.0.0",
+    "changelog": []
+  },
+  "neweracombat": {
+    "latest": "1.0.0",
+    "changelog": []
+  },
+  "neweraenvironment": {
+    "latest": "1.0.0",
+    "changelog": []
+  }
 }
