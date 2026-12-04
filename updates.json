@@ -2,9 +2,7 @@
   "neweraflora": {
     "latest": "2.8.0",
     "changelog": [
-      {"version": "2.8.0", "date": "2026-12-04", "text": "• 1. Plants have been reworked and updated as 3D models.
-2. IDs for crops from the mod have been standardized; this now enables compatibility with crafting recipes in other mods that use items from "New Era: Flora."
-3. An in-game update checker has been added (don't worry, there won't be any annoying chat notifications—we’re not barbarians, after all)."}
+      {"version": "2.8.0", "date": "2026-12-04", "text": "• 1. Plants have been reworked and updated as 3D models. | IDs for crops from the mod have been standardized; this now enables compatibility with crafting recipes in other mods that use items from "New Era: Flora." | An in-game update checker has been added (don't worry, there won't be any annoying chat notifications—we’re not barbarians, after all)."}
     ]
   },
   "newerageolosys": {
