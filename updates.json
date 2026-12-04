@@ -21,7 +21,13 @@
   },
   "newerafoundation": {
     "latest": "1.0.0",
-    "changelog": []
+    "changelog": [
+      {
+        "version": "1.1.0",
+        "date": "2026-12-04",
+        "text": "• Memory leak fix \n• new simple storage system like ae \n• new "iron-tier" shulkerboxes \n• redesign upgrades \n• add pump and pipes \n• add vacuum chests (collect items within a certain radius) \n• add ender-backpack (open your ender-chest) \n• add void barrel and tank delete items and liquids \n• fix magma-tier furnaces If nothing is being processed, they don't light up. \n• add lava feeder - It connects to the bottom of the furnace via pipes from the lava-pumping pump; this allows for smelting twice as fast and requires no other fuel. "
+      }
+    ]
   },
   "neweracombat": {
     "latest": "1.0.0",
