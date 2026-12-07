@@ -1,11 +1,11 @@
 {
   "neweraflora": {
-    "latest": "2.8.0",
+    "latest": "2.9.0",
     "changelog": [
       {
-        "version": "2.8.0",
-        "date": "2026-12-04",
-        "text": "• Plants have been reworked and updated as 3D models. \n• IDs for crops from the mod have been standardized; this now enables compatibility with crafting recipes in other mods that use items from New Era: Flora. \n• An in-game update checker has been added (don't worry, there won't be any annoying chat notifications—we’re not barbarians, after all).  "
+        "version": "2.9.0",
+        "date": "2026-12-07",
+        "text": "• New aquatic plant varieties have been added to enrich the appearance of rivers, lakes, ponds, seas, and oceans, making aquatic environments more diverse and natural.\n• New interactive plants have been introduced, featuring unique behaviors and interactions with players, mobs, and the surrounding environment. These include linking mushrooms that alert each other to a player's presence, warning bells found in Ancient Cities that can alert Wardens, the Batu mushroom, and more.\n• Plant spawn frequency has been reduced by 1.5 times. Plants are now rarer, while maintaining the overall lushness and diversity of the world.\n• Performance has been improved, especially on low-end PCs and laptops. The reduced number of plants in the world helps increase FPS and reduce system load.\n• The variety of turf, soil, and dirt blocks has been expanded. Different types of farmland now have their own crop growth modifiers. Experiment with them, discover their properties, and become a true master farmer!"
       }
     ]
   },
