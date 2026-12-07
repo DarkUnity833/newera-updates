@@ -8,8 +8,7 @@
         "text": "• New aquatic plant varieties have been added to enrich the appearance of rivers, lakes, ponds, seas, and oceans, making aquatic environments more diverse and natural.\n• New interactive plants have been introduced, featuring unique behaviors and interactions with players, mobs, and the surrounding environment. These include linking mushrooms that alert each other to a player's presence, warning bells found in Ancient Cities that can alert Wardens, the Batu mushroom, and more.\n• Plant spawn frequency has been reduced by 1.5 times. Plants are now rarer, while maintaining the overall lushness and diversity of the world.\n• Performance has been improved, especially on low-end PCs and laptops. The reduced number of plants in the world helps increase FPS and reduce system load.\n• The variety of turf, soil, and dirt blocks has been expanded. Different types of farmland now have their own crop growth modifiers. Experiment with them, discover their properties, and become a true master farmer!"
       }
     ]
-  }
-}
+  },
   "newerageolosys": {
     "latest": "2.8.0",
     "changelog": [
