@@ -10,20 +10,20 @@
     ]
   },
   "newerageolosys": {
-  "latest": "2.9.0",
-  "changelog": [
-    {
-      "version": "2.9.0",
-      "date": "2026-12-08",
-      "text": "• Added new mobs: Frostbite, Camel Husk, Nautilus, Zombie Nautilus, Happy Ghast, Sulfur Cube and Copper Golem. \n• Added spawn eggs for all new mobs. \n• Improved performance."
-    },
-    {
-      "version": "2.8.0",
-      "date": "2026-12-04",
-      "text": "• Ore unification has been slightly improved, adding broader mod support. \n• An in-game update checker has been added (don't worry, there won't be any annoying chat notifications—we’re not barbarians, after all)."
-    }
-  ]
-}
+    "latest": "2.9.0",
+    "changelog": [
+      {
+        "version": "2.9.0",
+        "date": "2026-12-08",
+        "text": "• Added new mobs: Frostbite, Camel Husk, Nautilus, Zombie Nautilus, Happy Ghast, Sulfur Cube and Copper Golem. \n• Added spawn eggs for all new mobs. \n• Improved performance."
+      },
+      {
+        "version": "2.8.0",
+        "date": "2026-12-04",
+        "text": "• Ore unification has been slightly improved, adding broader mod support. \n• An in-game update checker has been added (don't worry, there won't be any annoying chat notifications—we’re not barbarians, after all)."
+      }
+    ]
+  },
   "newerafoundation": {
     "latest": "1.0.0",
     "changelog": [
